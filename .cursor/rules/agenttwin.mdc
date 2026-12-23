@@ -3,4 +3,4 @@ description: Prepare and investigate AgentTwin workflow tests with explicit evid
 alwaysApply: false
 ---
 
-Read AGENTS.md and the appropriate skill in skills/. Start from a real application entry point, synthetic fixtures and supported provider contracts. Read https://agenttwin.si/docs/preparation.md and the current CLI help. Report unsupported operations instead of connecting to production. Use recorded state and assertions to verify results; do not weaken checks or substitute a demonstration workflow for the user's application. Keep credentials private.
+Follow the agenttwin-test-workflow skill. Start local MCP with `contract`; for a missing contract supply `episodes` with an independent `outcome.expectationSource` and count before execution. Review host commands and synthetic fixtures. Use `twin` for named gaps and `list` for episode IDs. After `contract` verifies, `run` clean, then `break` on the same source, workflow and seed. Replay each finding with `verify` and use `check_receipt` with `replay:true`. Report exact blockers, not passes. Preserve checks; never access production, share credentials or edit application code without authorization.

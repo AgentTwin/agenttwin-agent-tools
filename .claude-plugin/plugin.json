@@ -1,0 +1,24 @@
+{
+  "name": "agenttwin",
+  "version": "1.2.0",
+  "description": "Declare workflow outcomes with contract, run on local twins, break retries and verify findings. Replay proof with check_receipt.",
+  "author": {
+    "name": "AgentTwin",
+    "url": "https://agenttwin.si"
+  },
+  "homepage": "https://agenttwin.si/developers/",
+  "privacyPolicyUrl": "https://agenttwin.si/privacy/",
+  "repository": "https://github.com/AgentTwin/agenttwin-agent-tools",
+  "license": "MIT",
+  "keywords": [
+    "agent-testing",
+    "ai-agents",
+    "digital-twin",
+    "fault-injection",
+    "idempotency",
+    "stripe",
+    "mcp",
+    "regression-testing"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

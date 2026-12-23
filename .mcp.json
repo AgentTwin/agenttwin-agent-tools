@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agenttwin": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "agenttwin@latest", "mcp"]
+    },
+    "agenttwin-docs": {
+      "type": "http",
+      "url": "https://agenttwin.si/mcp/docs"
+    }
+  }
+}

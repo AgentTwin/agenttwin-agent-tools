@@ -1,6 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
+    "agenttwin": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "agenttwin@latest",
+        "mcp"
+      ]
+    },
     "agenttwin-docs": {
       "type": "streamable-http",
       "url": "https://agenttwin.si/mcp/docs"
