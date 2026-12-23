@@ -1,0 +1,38 @@
+{
+  "name": "agenttwin-agent-tools",
+  "version": "1.2.0",
+  "description": "AgentTwin for Claude Code, Codex and Cursor: declare outcomes, run on local twins and replay proof receipts over MCP.",
+  "keywords": [
+    "agent-skills",
+    "agent-testing",
+    "agenttwin",
+    "claude-code-plugin",
+    "codex-plugin",
+    "cursor-plugin",
+    "fault-injection",
+    "mcp",
+    "nodejs",
+    "workflow-testing"
+  ],
+  "license": "MIT",
+  "homepage": "https://agenttwin.si/developers/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AgentTwin/agenttwin-agent-tools.git"
+  },
+  "files": [
+    "AGENTS.md",
+    "LICENSE",
+    "README.md",
+    ".claude-plugin",
+    ".cursor-plugin",
+    ".cursor",
+    ".mcp.json",
+    "mcp.json",
+    "plugin.json",
+    "skills"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

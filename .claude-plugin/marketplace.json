@@ -1,0 +1,16 @@
+{
+  "name": "agenttwin",
+  "owner": {
+    "name": "AgentTwin",
+    "url": "https://agenttwin.si"
+  },
+  "description": "AgentTwin's official Claude Code plugin marketplace.",
+  "plugins": [
+    {
+      "name": "agenttwin",
+      "source": "./",
+      "description": "Test declared outcomes on local twins, inject faults and replay proof receipts.",
+      "category": "testing"
+    }
+  ]
+}

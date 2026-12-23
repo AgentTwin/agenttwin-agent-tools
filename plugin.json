@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agenttwin",
-  "version": "1.0.0",
-  "description": "Prepare reviewed AgentTwin tests and investigate recorded workflow failures.",
+  "version": "1.2.0",
+  "description": "Declare workflow outcomes with contract, run on local twins, break retries and verify findings. Replay proof with check_receipt.",
   "homepage": "https://agenttwin.si/developers/"
 }
